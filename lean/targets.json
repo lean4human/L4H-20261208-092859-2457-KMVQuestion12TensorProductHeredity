@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-092859-2457-KMVQuestion12TensorProductHeredity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $K$ be a field. An evolution algebra over $K$ is a vector space with a bilinear multiplication and a natural basis $(e_i)$, meaning $e_i e_j=0$ whenever $i\\ne j$. This condition makes the multiplication commutative. A subalgebra is a $K$-linear subspace $S$ closed under multiplication, with the inherited product. An evolution algebra is hereditary if every subalgebra is an evolution algebra with that product.\n\nFor every field $K$ and every pair of finite-dimensional hereditary evolution algebras $A,B$ over $K$, is the algebraic tensor product $A\\otimes_K B$ hereditary? The multiplication is the bilinear extension of\n$$\n(a\\otimes b)(a'\\otimes b')=(aa')\\otimes(bb').\n$$",
+          "title": "Tensor products of hereditary evolution algebras (Kaygorodov–Martín González–Viruel, Question 12)",
+          "value": "The product of the factors' natural bases gives a natural basis of the tensor product. The question asks whether every subalgebra of the tensor product also admits its own natural basis."
+        },
+        "zh": {
+          "statement": "设 $K$ 为域。$K$ 上的演化代数是带有双线性乘法和一组自然基 $(e_i)$ 的向量空间，满足 $e_i e_j=0$（当 $i\\ne j$ 时）。这个条件使乘法满足交换律。子代数是对乘法封闭的 $K$ 线性子空间 $S$，乘法由原代数限制得到。如果每个子代数在所继承的乘法下都是演化代数，就称原代数为遗传演化代数。\n\n对任意域 $K$ 和任意两个有限维遗传演化代数 $A,B$（均定义在 $K$ 上），代数张量积 $A\\otimes_K B$ 是否仍是遗传演化代数？张量积的乘法由下式双线性延拓得到\n$$\n(a\\otimes b)(a'\\otimes b')=(aa')\\otimes(bb').\n$$",
+          "title": "遗传演化代数的张量积（Kaygorodov、Martín González 与 Viruel 第 12 问）",
+          "value": "两个因子的自然基张量给出张量积的一组自然基。该问题进一步问，张量积的每个子代数是否也有自己的自然基。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Ivan Kaygorodov",
+          "Cándido Martín González",
+          "Antonio Viruel"
+        ],
+        "locator": "arXiv:2610.22248v1, §2.2.2, Question 12 (Hereditary evolution algebras), printed and PDF p. 22, tensor-product clause of the third sentence. The field, natural basis and finite-dimensional convention are in §1.1, p. 3.",
+        "path": "README.md",
+        "prior_credit": "Kaygorodov, Martín González and Viruel pose the tensor-product question in arXiv:2610.22248v1. Camacho, Khudoyberdiyev and Omirov study property P, which adds basis extension. García-Martínez and Pérez-Rodríguez distinguish the subalgebra notions. Cabrera Casado, Martín Barquero, Martín González and Tocino Sánchez give the tensor multiplication and show that the tensor product of two perfect factors is perfect. Together with Theorem 2 of Ladra and Pérez-Rodríguez, this proves preservation for a pair of perfect factors. The TrureTuring contributors refute the full tensor-product assertion with two copies of a two-dimensional hereditary algebra over F₂ at revision 319003fd4fb142c40fd66dcc33ac1295944461b1, TensorProductHeredityRefutation.result. The even-parity subalgebra has zero squares and a nonzero mixed product, so it cannot have a natural basis.",
+        "revision": "eb62ca89a9910660eebe6f48fd580662842aaad2",
+        "sha256": "ecf1fbcbe405485599f9900e2577f9d41bf1713ed04f1970ce547c7146e9348d"
+      },
+      "state": "preparing",
+      "target_digest": "4a208dec4dce7f3e8e0544c854475ab6811325b21bc90cbdc8ccd59ff5a54a98"
+    }
+  }
 }
