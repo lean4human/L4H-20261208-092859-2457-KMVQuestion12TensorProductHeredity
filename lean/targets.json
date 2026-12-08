@@ -24,6 +24,30 @@
           "value": "两个因子的自然基张量给出张量积的一组自然基。该问题进一步问，张量积的每个子代数是否也有自己的自然基。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension zero, the zero and full subspaces, arbitrary characteristic, and degenerate or non-perfect factors are included. A subalgebra basis is intrinsic.",
+        "correspondence": {
+          "conclusion": "The algebraic tensor product with its induced multiplication is hereditary.",
+          "correspondence": "Transport to coordinate spaces preserves multiplication-closed subspaces and intrinsic natural bases. Tensoring the coordinate isomorphisms transports the tensor product multiplication. The quantifiers and conclusion therefore cover the whole tensor-product clause.",
+          "definitions": "Section 1.1 fixes a field and the finite-dimensional convention. An evolution algebra has a natural basis with zero mixed products. Heredity quantifies over all multiplication-closed linear subspaces with their inherited multiplication.",
+          "hypotheses": "The two factors are finite-dimensional hereditary evolution algebras over a common field of arbitrary characteristic.",
+          "reviewer": "site-review-l2NW1njJxtHNboo8nlE-uqotdNfWfPJoj28VWoH8mNo",
+          "scope": "The tensor-product clause of Question 12. The direct-sum clause has its own Lean4Human ID. The classification, graph detection and ideal questions have separate predicates.",
+          "source_statement": "Kaygorodov, Martín González and Viruel, arXiv:2610.22248v1, §2.2.2, Question 12, p. 22. https://arxiv.org/html/2610.22248v1#Thmquestion12 “Characterise the evolution algebras all of whose subalgebras are evolution algebras. Is this property detected by the graphs? Is it preserved by tensor products and direct sums? What about ideals?”"
+        },
+        "dependencies": "Mathlib supplies bilinear maps, their restrictions, bases and the algebraic tensor product. The fixed TrureTuring result negates a definitionally equal claim.",
+        "domains": "A common field K, dimensions m,n ∈ ℕ and bilinear products on Fin m → K and Fin n → K. All multiplication-closed Submodules of the resulting algebras and tensor product are tested.",
+        "evidence": {
+          "audit_sha256": "98ad676e7c82d53b1135cb6c4b9395a174d739a3e74e144d7f0accd2045a35f5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8e7c2835e8ff915d9b877f35d41159cf424782b90b114f51cf7099c835798b56"
+        },
+        "nonvacuity": "The fixed disproof proves every premise for two copies of a two-dimensional F₂ algebra with nonzero product, then exhibits a closed subspace of their tensor product without a natural basis.",
+        "preparer": "site-publication-eb62ca89a9910660eebe6f48fd580662842aaad2",
+        "reviewer": "site-review-l2NW1njJxtHNboo8nlE-uqotdNfWfPJoj28VWoH8mNo",
+        "source_sha256": "ecf1fbcbe405485599f9900e2577f9d41bf1713ed04f1970ce547c7146e9348d",
+        "target_digest": "4a208dec4dce7f3e8e0544c854475ab6811325b21bc90cbdc8ccd59ff5a54a98"
+      },
       "source": {
         "authors": [
           "Ivan Kaygorodov",
@@ -36,7 +60,7 @@
         "revision": "eb62ca89a9910660eebe6f48fd580662842aaad2",
         "sha256": "ecf1fbcbe405485599f9900e2577f9d41bf1713ed04f1970ce547c7146e9348d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "4a208dec4dce7f3e8e0544c854475ab6811325b21bc90cbdc8ccd59ff5a54a98"
     }
   }

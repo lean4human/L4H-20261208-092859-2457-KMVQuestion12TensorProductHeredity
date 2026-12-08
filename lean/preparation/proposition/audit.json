@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimensions zero and arbitrary characteristic are included.",
+      "clause": "field-and-dimensions",
+      "conclusion": "Heredity of the tensor product is tested over K.",
+      "definitions": "A basis identifies each finite-dimensional K-vector space with its coordinate space.",
+      "dependencies": "Mathlib Field, Module and LinearMap.",
+      "hypotheses": "Both product maps are bilinear over that same field.",
+      "nonvacuity": "Zero products work in every dimension. The fixed counterexample uses F₂ and m=n=2.",
+      "quantifiers": "One field K and two arbitrary dimensions m,n.",
+      "scope_and_credit": "The survey states the field and finite-dimensional conventions in §1.1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero algebra has an empty natural basis. The multiplication may be nonassociative, nonunital, degenerate or non-perfect.",
+      "clause": "natural-basis",
+      "conclusion": "The same definition applies to every inherited subspace product.",
+      "definitions": "Module.Basis gives a spanning independent family. The natural-basis condition implies the explicit commutativity conjunct by bilinearity.",
+      "dependencies": "Mathlib Module.Basis and bilinear LinearMap.",
+      "hypotheses": "Each factor satisfies IsEvolutionAlgebra.",
+      "nonvacuity": "The standard coordinate basis is natural for the two-dimensional witness.",
+      "quantifiers": "The basis is existential and the mixed-product condition holds for every pair of distinct indices.",
+      "scope_and_credit": "The natural-basis definition is in §1.1 of Kaygorodov, Martín González and Viruel.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero subspace and the entire space are included.",
+      "clause": "heredity",
+      "conclusion": "Each such S satisfies IsEvolutionAlgebra for its restricted product.",
+      "definitions": "inheritedProduct restricts both inputs and the output to S. The natural basis is a basis of S itself.",
+      "dependencies": "Mathlib Submodule and bilinear domain and codomain restrictions.",
+      "hypotheses": "Closure means μ x y belongs to S for all x,y in S.",
+      "nonvacuity": "In a two-dimensional factor each proper subspace has at most one basis vector.",
+      "quantifiers": "The target quantifies over every Submodule and every proof of multiplication closure.",
+      "scope_and_credit": "Question 12 asks for intrinsic heredity. Camacho–Khudoyberdiyev–Omirov [32] study the stronger extension property P and García-Martínez–Pérez-Rodríguez [58] distinguish the subalgebra notions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero factor gives a zero tensor product. The assertion allows characteristic two and non-perfect factors.",
+      "clause": "tensor-preservation",
+      "conclusion": "Every multiplication-closed subspace of the tensor product has a natural basis. The fixed upstream theorem negates this affirmative proposition.",
+      "definitions": "TensorProduct.map₂ extends (a⊗b)(a′⊗b′)=(aa′)⊗(bb′) bilinearly.",
+      "dependencies": "Mathlib TensorProduct.map₂ and the independently compiled fixed upstream result.",
+      "hypotheses": "Both evolution algebras must be hereditary.",
+      "nonvacuity": "Two hereditary factors over F₂ yield a closed even-parity hyperplane with zero squares and a nonzero mixed product.",
+      "quantifiers": "Universal over the common field, dimensions and both multiplications.",
+      "scope_and_credit": "Survey §1.7 and [17] Definition 3.1 fix tensor multiplication. [17] Proposition 3.8 and [77] Theorem 2 imply the perfect-factor case. TrureTuring PR #35438 settles the full tensor-product clause negatively.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8e7c2835e8ff915d9b877f35d41159cf424782b90b114f51cf7099c835798b56",
+  "repository": "lean4human/L4H-20261208-092859-2457-KMVQuestion12TensorProductHeredity",
+  "reviewer_operation": "site-review-l2NW1njJxtHNboo8nlE-uqotdNfWfPJoj28VWoH8mNo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed v1 PDF and HTML agree on Question 12. Section 1.1 specifies arbitrary fields, natural bases and the default finite-dimensional setting. The first and third sentences of Question 12 specify the heredity predicate and tensor operation, and §1.7 and reference [17] specify the algebraic tensor multiplication. Transport along finite coordinate bases preserves the complete antecedent and conclusion. The frozen English and Chinese publication inputs agree with this interpretation. The original paper poses this clause, references [17] and [77] give the perfect-factor case, and the fixed TrureTuring theorem gives the full negative answer.",
+  "source_digest": "ecf1fbcbe405485599f9900e2577f9d41bf1713ed04f1970ce547c7146e9348d",
+  "target_id": "proposition"
+}
